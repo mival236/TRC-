@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import './styles.css';
+import './club.css';
+import Activities from './sections/Activities';
 
 import StormBackground from './three/StormBackground';
 import Cursor from './components/Cursor';
@@ -38,6 +40,7 @@ export default function App() {
         <About />
         <Domains />
         <Projects />
+        <Activities />
         <Team />
         <Join />
       </main>

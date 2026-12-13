@@ -98,42 +98,15 @@ export const DOMAINS = [
 export const DOMAIN_COLOR = Object.fromEntries(DOMAINS.map((d) => [d.id, d.color]));
 
 export const PROJECTS = [
-  { id: 'giggrad',   name: 'Robofest GUJCOST',      desc: 'Participation',        domain: 'web',     tech: ['Next.js', 'PostgreSQL', 'Razorpay'], color: '#378add' },
-  { id: 'clubsync',  name: 'ClubSync',     desc: 'College event management app',       domain: 'app',     tech: ['Flutter', 'Firebase'],               color: '#7c6ff7' },
-  { id: 'mediscan',  name: 'MediScan',     desc: 'AI-powered symptom checker',         domain: 'ai',      tech: ['PyTorch', 'FastAPI'],                color: '#1dc891' },
-  { id: 'stylebot',  name: 'StyleBot',     desc: 'AI fashion recommendation engine',   domain: 'ai',      tech: ['LangChain', 'Next.js'],              color: '#1dc891' },
-  { id: 'pulse',     name: 'E yantra', desc: 'Eyantra Robotics Competition IIT Bombay',domain: 'web',     tech: ['React', 'Node.js'],                  color: '#378add' },
-  { id: 'fintrack',  name: 'FinTrack',     desc: 'Student expense tracker app',        domain: 'app',     tech: ['React Native', 'Supabase'],          color: '#7c6ff7' },
-  { id: 'designkit', name: 'DesignKit',    desc: 'Shared UI component library',        domain: 'ui',      tech: ['Storybook', 'Figma tokens'],         color: '#d4537e' },
-  { id: 'devops101', name: 'DevOps 101',   desc: 'Beginner DevOps workshop kit',       domain: 'backend', tech: ['Docker', 'GitHub Actions'],          color: '#f0a500' },
+  { name: 'Autonomous Maze Solver', category: 'Ground', photo: 'AMS', alt: 'Maze solver beside the competition arena', description: 'At RoboFest 5.0, the team ran its robot through a maze revealed on competition day.' },
+  { name: 'Intelligent Ground Vehicle', category: 'Ground', photo: 'IGV', second: 'IGV_', alt: 'Six-wheel rover with rocker-bogie suspension', description: 'The suspension lets the wheels follow uneven terrain while the differential helps balance the chassis.' },
+  { name: 'Autonomous Underwater Vehicle', category: 'Underwater', photo: 'AUV', alt: 'Underwater prototype with its tubular frame', description: 'The team demonstrated the vehicle underwater during the second level of RoboFest 5.0.' },
+  { name: 'CropDrop Bot', category: 'Ground', photo: 'CROP_DROP_BOT', alt: 'CropDrop Bot electronics mounted on a wheeled chassis', description: 'Built for the e-Yantra agricultural logistics challenge using embedded control and Python.' },
+  { name: 'Hexapod', category: 'Ground', photo: 'Hexapod', alt: 'Six articulated legs extending from the hexapod chassis', description: 'The club’s six-legged robot cleared Stage 1 at RoboFest 4.0.' },
+  { name: 'Drone', category: 'Aerial', photo: 'DRONE', alt: 'Multirotor airframe and electronics viewed from above', description: 'An aerial platform from the club’s unmanned vehicle project collection.' },
 ];
 
-export const PROJECT_FILTERS = [
-  { id: 'all', label: 'All' },
-  { id: 'web', label: 'Web' },
-  { id: 'app', label: 'App' },
-  { id: 'ai', label: 'AI' },
-  { id: 'ui', label: 'UI' },
-  { id: 'backend', label: 'Backend' },
-];
-
-export const CREW = [
-  { name: 'Aarav Menon',  role: 'President',          specialty: 'React',    bio: 'Building in public since 2023. Ships first, sleeps later.', c1: '#7c6ff7', c2: '#1dc891' },
-  { name: 'Diya Nair',    role: 'Tech Lead — Web',    specialty: 'Next.js',  bio: 'Turns Figma into pixel-perfect web in record time.',        c1: '#378add', c2: '#7c6ff7' },
-  { name: 'Karan Iyer',   role: 'Tech Lead — AI',     specialty: 'PyTorch',  bio: 'Talks to GPUs more than people. Loves a clean loss curve.', c1: '#1dc891', c2: '#f0a500' },
-  { name: 'Meera Pillai', role: 'Design Head',        specialty: 'Figma',    bio: 'Believes whitespace is a feature, not a bug.',              c1: '#d4537e', c2: '#7c6ff7' },
-];
-
-export const LEADS = [
-  { name: 'Rohan S.',  role: 'App Lead',     color: '#7c6ff7' },
-  { name: 'Ananya K.', role: 'Backend Lead', color: '#f0a500' },
-  { name: 'Vikram R.', role: 'DevOps',       color: '#378add' },
-  { name: 'Sneha M.',  role: 'UI Lead',      color: '#d4537e' },
-  { name: 'Aditya N.', role: 'OSS Lead',     color: '#1dc891' },
-  { name: 'Priya V.',  role: 'ML Lead',      color: '#1dc891' },
-  { name: 'Nikhil J.', role: 'Events',       color: '#f0a500' },
-  { name: 'Tara B.',   role: 'Outreach',     color: '#d4537e' },
-];
+export const PROJECT_FILTERS = ['All', 'Ground', 'Underwater', 'Aerial'];
 
 export const BRANCHES = [
   'CSE S1', 'CSE S2', 'CSE-AI S1', 'CSE-AI S2',
@@ -144,7 +117,8 @@ export const NAV_LINKS = [
   { id: 'about', label: 'About' },
   { id: 'domains', label: 'Domains' },
   { id: 'projects', label: 'Projects' },
-  { id: 'team', label: 'Team' },
+  { id: 'activities', label: 'Activities' },
+  { id: 'team', label: 'Club life' },
   { id: 'join', label: 'Join' },
 ];
 

@@ -23,7 +23,7 @@ export default function Hero() {
 
       <motion.div className="hero-content" variants={container} initial="hidden" animate="show">
         <motion.div className="hero-pill" variants={item}>
-          <span className="dot" /> Engineering the future · Join the movement
+          <span className="dot" /> Amrita School of Engineering · Amritapuri
         </motion.div>
 
         <motion.h1 className="hero-title" variants={item}>THE ROBOTICS CLUB</motion.h1>
@@ -37,19 +37,12 @@ export default function Hero() {
         </motion.div>
 
         <motion.div className="cta-row" variants={item}>
-          <button className="btn primary sheen" onClick={scrollTo('about')}>
-            Enter the galaxy <Icon name="arrowRight" size={16} />
+          <button className="btn primary sheen" onClick={scrollTo('projects')}>
+            Explore our robots <Icon name="arrowRight" size={16} />
           </button>
-          <button className="btn ghost" onClick={scrollTo('join')}>Apply now</button>
+          <button className="btn ghost" onClick={scrollTo('join')}>Connect with us</button>
         </motion.div>
 
-        <motion.div className="hero-stats" variants={item}>
-          <div><b>120+</b><span>MEMBERS</span></div>
-          <span className="sep" />
-          <div><b>34</b><span>PROJECTS SHIPPED</span></div>
-          <span className="sep" />
-          <div><b>10+</b><span>WORKSHOPS</span></div>
-        </motion.div>
       </motion.div>
 
       <motion.div className="scroll-hint" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 2.2 }}>
