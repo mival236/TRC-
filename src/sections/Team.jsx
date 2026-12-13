@@ -1,24 +1,19 @@
-import { motion } from 'framer-motion';
-import TeamCard from '../components/TeamCard';
-import { CREW } from '../data/content';
+import ClubPhoto from '../components/ClubPhoto';
+
+const photos = [
+  ['Club_members', 'Club members with their robots at the display table'],
+  ['members', 'Student team presenting its builds'],
+  ['bot_', 'A hands-on robot demonstration'],
+  ['robot', 'Humanoid robot from the club collection'],
+];
 
 export default function Team() {
   return (
-    <section id="team" className="section team">
-      <motion.span className="label" initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }}>
-        // crew manifest
-      </motion.span>
-      <motion.h2
-        className="section-title"
-        initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
-        transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-      >
-        Meet the crew
-      </motion.h2>
-
-      <div className="crew-row">
-        {CREW.map((m, i) => <TeamCard key={m.name} member={m} index={i} />)}
-      </div>
+    <section id="team" className="section club-section">
+      <h2 className="section-title">Club life</h2>
+      <p>Senior and junior members meet to review prototypes, share hardware and demonstrate their work. Faculty coordinators Dr. Jayasree P.R. and Ms. Jayasree K.R. support the club in the Department of Electrical and Electronics Engineering.</p>
+      <div className="club-gallery">{photos.map(([file, caption]) =>
+        <ClubPhoto key={file} file={file} caption={caption} />)}</div>
     </section>
   );
 }

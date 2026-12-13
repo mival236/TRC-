@@ -28,7 +28,7 @@ export default function NavBar() {
     <>
       <nav className={`nav ${scrolled ? 'scrolled' : ''}`}>
         <a href="#hero" className="brand" onClick={go('hero')}>
-          <span className="mark"><Icon name="rocket" size={18} /></span>
+          <img className="club-logo" src={import.meta.env.BASE_URL + 'club/TRC_Logo.webp'} alt="" />
           <span className="brand-text">
             THE ROBOTICS CLUB
             <small>INNOVATE · BUILD · AUTOMATE</small>
@@ -50,7 +50,7 @@ export default function NavBar() {
               </a>
             ))}
           </div>
-          <button className="nav-cta" onClick={go('join')}>Apply now</button>
+          <button className="nav-cta" onClick={go('join')}>Contact</button>
           <button className="hamburger" aria-label="Open menu" onClick={() => setOpen(true)}>
             <Icon name="menu" size={24} />
           </button>
@@ -81,7 +81,7 @@ export default function NavBar() {
               initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.08 * NAV_LINKS.length + 0.1 }}
             >
-              Apply now
+              Contact
             </motion.button>
           </motion.div>
         )}
